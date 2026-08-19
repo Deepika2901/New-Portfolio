@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./index.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/7e53dbb23e.js" crossorigin="anonymous"></script>
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <main>
+    <!-- =====================navbar========================== -->
+        <nav>
+            <h1>DG</h1>
+            <div class="nav-list" id="menu">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Skills</a>
+                <a href="#">Projects</a>
+                <a href="#">Education</a>
+                <a href="#">Contact</a>
+                <button class="btn"><a href="#"> Download Resume </a></button>
+            </div>
+            <section>
+            
+            <p class="menu-icon" onclick="menubar()" ><i class="fa-solid fa-bars "></i></p>
+            </section>
+        </nav>
+
+<!-- =========================profile section======================== -->
+        <div class="profile-section">
+            <section class="profile-about">
+                <h3 class="headText">Hi, I'm</h3>
+                <h1>Deepika <span class="multiColorText">G</span></h1>
+                <!-- <h4>FRONTEND <span>DEVELOPER</span></h4> -->
+                 <h4>Iam <span id="text"></span></h4>
+                <p class="profile-para">I design and build responsive, user-friendly web interfaces that bring ideas to life.</p>
+                <div class="profile-buttons">
+                    <button class="btn">Hire Me <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="white"><path d="m216-160-56-56 464-464H360v-80h400v400h-80v-264L216-160Z"/></svg></button>
+                    <button onclick="view()">View my work <i class="fa-brands fa-wpforms" style="color: white;font-size: 18px"></i></button>
+                </div>
+                <div class="profile-icons">
+                    <a href="https://github.com/Deepika2901" ><i class="fa-brands fa-github" ></i></a>
+                    <a href="https://www.linkedin.com/in/deepika-guna29"><i class="fa-brands fa-linkedin-in" ></i></a>
+                    <a><i class="fa-brands fa-instagram" ></i></a>
+                    <a><i class="fa-regular fa-envelope" ></i></a>
+                </div>
+            </section>
+
+            <section class="profile-pic">
+                <div class="profile-bg">
+                    
+                    <div class="shape"> <img src="./assets/profile2.png" alt="profile-pic"/></div>
+                   <!-- <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#0F62FE" d="M47.2,-67.5C60.5,-64.9,70.1,-50.7,71.3,-36.1C72.5,-21.5,65.2,-6.6,60.5,6.9C55.7,20.3,53.4,32.3,47.9,45.1C42.4,57.8,33.7,71.3,21.2,77.4C8.7,83.5,-7.5,82.1,-20.2,75.4C-32.9,68.6,-42.1,56.6,-46.7,44.3C-51.3,32.1,-51.2,19.7,-55.5,6.5C-59.8,-6.8,-68.4,-21,-65.9,-31.6C-63.5,-42.2,-49.8,-49.3,-37,-52C-24.1,-54.8,-12.1,-53.3,2.5,-57.1C17,-60.9,33.9,-70.1,47.2,-67.5Z" transform="translate(100 100)" />
+</svg> -->
+                   
+                </div>
+                <div id="dots2" class="dotBox dot2">
+
+                </div>
+                <div id="dots" class="dotBox">
+
+                </div>
+
+                <div class="triangle">
+
+                </div>
+                <div class="triangle tri1">
+
+                </div>
+                <div class="circle circle2">
+                    <p></p>
+                </div>
+                <div class="circle">
+                    <p></p>
+                </div>
+                <p class="small-dot"></p>
+                 <p class="small-dot sm2"></p>
+                  <p class="small-dot sm3"></p>
+                   <p class="small-dot sm4"></p>
+                    <p class="small-dot sm5"></p>
+                <div class="quotes">
+                    <p>Turning ideas <br/> into interactive <br/><span  class="multiColorText">web experiences.</span> </p>
+                    <h3> </h3>
+                </div>
+            </section>
+
+        </div>
+
+<!-- =========================about section========================= -->
+        <div class="about">
+            <section class="about-content">
+                <h3 class="headText">ABOUT ME</h3>
+                <h2>I'm Passionate developer who loves to <span class="multiColorText">code</span></h2>
+                <p class="profile-para">I enjoy building clean, modern and responsive websites with a focus on great UI/UX and performance</p>
+                <div class="about-box">
+                    <section>
+                        <i class="fa-solid fa-brain" ></i>
+                        <h3>Problem Solver</h3>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-book-open-reader"></i>
+                        <h3>Quick Learner</h3>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-users" ></i>
+                        <h3>Team Player</h3>
+                    </section>
+                </div>
+            </section>
+            <section class="about-image">
+                    <img src="./assets/about-image.png" alt="Computer-image"/>
+            </section>
+        </div>
+
+<!-- ==============================skill============================== -->
+        
+        <div class="skill">
+            <h3 class="headText">MY SKILL</h3>
+            <section class="skill-container">
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog1" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">95%</div>
+                    
+                        <p>HTML</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog2" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">90%</div>
+                    
+                        <p>CSS</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog3" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">75%</div>
+                    
+                        <p>Bootstrap</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog4" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">90%</div>
+                    
+                        <p>JavaScript</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog5" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">85%</div>
+                    
+                        <p>React</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog6" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">80%</div>
+                    
+                        <p>Git & Github</p>
+                    
+                </div>
+            </section>
+
+            <section class="skill-icons">
+                <img src="./assets/html-5.png" alt="html image"/>
+                <img src="./assets/css3.png" alt="html image"/>
+                <img src="./assets/bootstrap.png" alt="html image"/>
+                <img src="./assets/JavaScript.png" alt="html image"/>
+                <img src="./assets/react.png" alt="html image"/>
+                <img src="./assets/git.png" alt="html image"/>
+                 <i class="fa-brands fa-github"></i>
+            </section>
+        </div>
+
+<!-- ==========================Project section================== -->
+    <div class="project">
+        <div class="project-head">
+        <h3 class="headText">FEATURED PROJECTS</h3>
+        <a href="./project.html">View All Projects <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div> 
+        <div class="project-container">
+            <section class="project-card">
+                <div class="project-image">
+                    <img src="./assets/crazy-img.png" onclick="projectOne('Crazy-Cap/')"/>
+                    <p> <i class="fa-solid fa-droplet" style="color:#22D3EE;"></i></p>
+                </div>
+                <div class="project-content">
+                    <h2>Crazy Cap</h2>
+                    <p>Responsive product landing page
+with a modern UI.</p>
+                    <div>
+                        <span>HTML</span>
+                        <span>CSS</span>
+    
+                    </div>
+                    <section class="project-icon">
+                    <a href="https://deepika2901.github.io/Crazy-Cap/">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" ></i></a>
+                    <a href="#"><i class="fa-brands fa-github" style="color:white"></i> Github</a>
+                    </section>
+                </div>
+            </section>
+
+             <section class="project-card">
+                <div class="project-image">
+                    <img src="./assets/dj-img.png" onclick="projectOne('DJ-website/')"/>
+                    <p><i class="fa-solid fa-headphones" style="color:#06B6D4;"></i></p>
+                </div>
+                <div class="project-content">
+                    <h2>DJ Flux</h2>
+                    <p>Responsive DJ event landing page with a modern and vibrant UI.</p>
+                    <div>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        
+                    </div>
+                    <section class="project-icon">
+                    <a href="https://deepika2901.github.io/DJ-website/">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" ></i></a>
+                    <a href="#"><i class="fa-brands fa-github" style="color:white"></i> Github</a>
+                    </section>
+                </div>
+            </section>
+
+             <section class="project-card">
+                <div class="project-image">
+                    <img src="./assets/uni-img.png" onclick="projectOne('university-website/')"/>
+                    <p><i class="fa-solid fa-graduation-cap"></i></p>
+                </div>
+                <div class="project-content">
+                    <h2>University website</h2>
+                    <p>Responsive university website with
+a clean and modern UI.</p>
+                    <div>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                    <section class="project-icon">
+                    <a href="https://deepika2901.github.io/university-website/">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" ></i></a>
+                    <a href="#"><i class="fa-brands fa-github" style="color:white"></i> Github</a>
+                    </section>
+                </div>
+            </section>
+
+            
+            
+        </div>
+    </div>
+<!-- =======================experience=====education=========== -->
+    <div class="Ex-Edu">
+        <div class="experience">
+            <h1 class="headText">EXPERIENCE</h1>
+            <h2>Frontend Developer Intern</h2>
+            <section>
+                <p>8Queens Software Technologies Pvt Ltd</p>
+                <p class="ex-color">Aug 2025</p>
+            </section>
+            <ul>
+                <li>Worked on responsive websites using HTML,CSS,Javascript.</li>
+                <li>Collaborated with the team to build user-friendly interfaces.</li>
+            </ul>
+        </div>
+        <div class="line">
+            <p></p>
+            <span></span>
+            <h1><i class="fa-solid fa-briefcase"></i></h1>
+            <h3></h3>
+        </div>
+        <div class="education">
+            <h1 class="headText">EDUCATION</h1>
+            <h2>B.E Computer Science Engineering</h2>
+            <section>
+            <p>Sri Venkateshwara College of Engineering and Technology</p>
+            <p class="ex-color">2022-2026</p>
+            </section>
+            <h3>CGPA:8.20</h3>
+        </div>
+
+    </div>
+
+<!-- =============================contact================= -->
+
+    <div class="contact">
+        <section class="contact-about">
+            <h1 class="headText">LET'S CONNECT</h1>
+            <p>Have a project in mind or want to say hello? Feel free to reach out!</p>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <p class="contact-email">deepikaguna200529@gmail.com</p>
+            </div>
+             <div>
+                <i class="fa-solid fa-phone" ></i>
+                <p>+91 6381448901</p>
+            </div>
+             <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <p>Chennai, Tamilnadu, India.</p>
+            </div>
+        </section>
+
+        <section class="arrow">
+            <img src="./assets/arrow.png" alt="arrow image"/>
+        </section>
+
+        <form>
+            <div>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+            </div>
+            <input type="text" placeholder="subject">
+            <textarea>Your Message</textarea>
+            <button >Send Message</button>
+        </form>
+    </div>
+    </main>
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
