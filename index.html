@@ -17,13 +17,13 @@
         <nav>
             <h1>DG</h1>
             <div class="nav-list" id="menu">
-                <a href="#">Home</a>
-                <a href="#">About</a>
-                <a href="#">Skills</a>
-                <a href="#">Projects</a>
-                <a href="#">Education</a>
-                <a href="#">Contact</a>
-                <button class="btn"><a href="#"> Download Resume </a></button>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skill">Skills</a>
+                <a href="./project.html">Projects</a>
+                <a href="#Ex-Edu">Education</a>
+                <a href="#contact">Contact</a>
+                <button class="btn"><a href="./assets/Deepika_Guna_Resume.pdf" download > Download Resume </a></button>
             </div>
             <section>
             
@@ -32,7 +32,7 @@
         </nav>
 
 <!-- =========================profile section======================== -->
-        <div class="profile-section">
+        <div class="profile-section" id="home">
             <section class="profile-about">
                 <h3 class="headText">Hi, I'm</h3>
                 <h1>Deepika <span class="multiColorText">G</span></h1>
@@ -46,8 +46,8 @@
                 <div class="profile-icons">
                     <a href="https://github.com/Deepika2901" ><i class="fa-brands fa-github" ></i></a>
                     <a href="https://www.linkedin.com/in/deepika-guna29"><i class="fa-brands fa-linkedin-in" ></i></a>
-                    <a><i class="fa-brands fa-instagram" ></i></a>
-                    <a><i class="fa-regular fa-envelope" ></i></a>
+                    <a href="https://wa.me/916381448901" target="_blank"><i class="fa-brands fa-whatsapp" ></i></a>
+                    <a href="mailto:deepikaguna200529@gmail.com"><i class="fa-regular fa-envelope" ></i></a>
                 </div>
             </section>
 
@@ -93,7 +93,7 @@
         </div>
 
 <!-- =========================about section========================= -->
-        <div class="about">
+        <div class="about" id="about">
             <section class="about-content">
                 <h3 class="headText">ABOUT ME</h3>
                 <h2>I'm Passionate developer who loves to <span class="multiColorText">code</span></h2>
@@ -120,7 +120,7 @@
 
 <!-- ==============================skill============================== -->
         
-        <div class="skill">
+        <div class="skill" id="skill">
             <h3 class="headText">MY SKILL</h3>
             <section class="skill-container">
                 <div class="skill-box">
@@ -200,6 +200,45 @@
                         <p>Git & Github</p>
                     
                 </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog3" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">75%</div>
+                    
+                        <p>Node JS</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog6" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">80%</div>
+                    
+                        <p>Express JS</p>
+                    
+                </div>
+
+                <div class="skill-box">
+                    
+                        <svg width="120"  height="120">
+                            <circle class="bg" cx="60" cy="60" r="50"></circle>
+                            <circle class="progress prog4" cx="60" cy="60" r="50"></circle>
+                        </svg>
+
+                        <div class="number">90%</div>
+                    
+                        <p>MongoDB</p>
+                    
+                </div>
             </section>
 
             <section class="skill-icons">
@@ -210,6 +249,7 @@
                 <img src="./assets/react.png" alt="html image"/>
                 <img src="./assets/git.png" alt="html image"/>
                  <i class="fa-brands fa-github"></i>
+                 <img src="./assets/nodejs-logo.png" alt="node js image"/>
             </section>
         </div>
 
@@ -286,10 +326,10 @@ a clean and modern UI.</p>
         </div>
     </div>
 <!-- =======================experience=====education=========== -->
-    <div class="Ex-Edu">
+    <div class="Ex-Edu" id="Ex-Edu">
         <div class="experience">
             <h1 class="headText">EXPERIENCE</h1>
-            <h2>Frontend Developer Intern</h2>
+            <h2>Full Stack Developer Intern</h2>
             <section>
                 <p>8Queens Software Technologies Pvt Ltd</p>
                 <p class="ex-color">Aug 2025</p>
@@ -319,7 +359,7 @@ a clean and modern UI.</p>
 
 <!-- =============================contact================= -->
 
-    <div class="contact">
+    <div class="contact" id="contact">
         <section class="contact-about">
             <h1 class="headText">LET'S CONNECT</h1>
             <p>Have a project in mind or want to say hello? Feel free to reach out!</p>
@@ -341,15 +381,18 @@ a clean and modern UI.</p>
             <img src="./assets/arrow.png" alt="arrow image"/>
         </section>
 
-        <form>
+        <form  id="contactForm">
+            <input type="hidden" name="access_key" value="3b01701e-fa6d-46d5-a537-0ec71370177d">
             <div>
-                <input type="text" placeholder="Your Name">
-                <input type="email" placeholder="Your Email">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
             </div>
-            <input type="text" placeholder="subject">
-            <textarea>Your Message</textarea>
-            <button >Send Message</button>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+            <p id="result"></p>
         </form>
+        
     </div>
     </main>
 

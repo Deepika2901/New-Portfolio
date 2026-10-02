@@ -31,9 +31,9 @@ function view(){
 
 let words = [
     "Frontend Developer",
-    // "Web Designer",
-    // "JavaScript Developer",
-    // "React Developer"
+    "Web Designer",
+    "React Developer",
+    "MERN Stack Developer"
 ];
 let text = document.getElementById("text");
 
@@ -74,3 +74,33 @@ function menubar(){
         menu.classList.toggle("menu-list");
         
 }
+
+// ====================form submission==============
+const form = document.getElementById("contactForm");
+const result = document.getElementById("result");
+
+form.addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+
+    result.innerText = "Sending...";
+
+    const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+        result.innerText = "Message sent successfully!";
+        form.reset();
+
+        setTimeout(()=>{
+            result.innerText="";
+        },3000)
+    } else {
+        result.innerText = "Something went wrong. Please try again.";
+    }
+});

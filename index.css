@@ -8,6 +8,9 @@
     ---primary---:white;
     ---secondary---:black;
 }
+html{
+    scroll-behavior: smooth;
+}
 main{
     padding: 30px 50px;
     /* background-color: #131d3a; */
@@ -1999,4 +2002,10 @@ form button{
 
 .extra{
     width: 100% !important;
+}
+
+#result{
+    color: white;
+    margin-top: 15px;
+    margin-left: 10px;
 }
